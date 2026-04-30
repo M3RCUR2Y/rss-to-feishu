@@ -1,0 +1,13 @@
+{
+  "inbox": {
+    "fields": {
+      "title": "标题",
+      "source": "来源",
+      "url": "URL",
+      "date": "日期",
+      "tags": "标签",
+      "status": "状态",
+      "content": "内容摘要"
+    }
+  }
+}

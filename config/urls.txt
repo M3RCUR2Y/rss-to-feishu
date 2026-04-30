@@ -1,0 +1,14 @@
+# RSS 订阅源列表
+# 格式：每行一个 RSS 源 URL，# 开头的行为注释
+# 使用时替换为你自己的订阅源
+
+## 示例：AI 资讯媒体
+https://www.jiqizhixin.com/rss
+https://www.qbitai.com/feed
+
+## 示例：头部模型厂商
+https://openai.com/news/rss.xml
+https://blog.google/technology/ai/rss/
+
+## 示例：技术社区
+https://news.ycombinator.com/rss
